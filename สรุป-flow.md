@@ -20,7 +20,7 @@
 ### APIs
 Method| Url | Description | Sample Valid Request Body | Sample Valid Response Body | 
 --- | --- | --- | --- |--- |
-Get | /api/products | get product info | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/product_info_request) | [JSON](#product_info_response) | 
+Get | /api/products | get product info | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/product_info_request#product_info_request) | [JSON](#product_info_response) | 
 Get | /api/products/{id} | get product detail | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/product_detail_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/product_detail_response) |  
 Post | /api/basket/create | create basket | JSON | JSON | 
 Post | /api/basket/enquiry | get basket detail | JSON | JSON | 
@@ -32,6 +32,7 @@ Get | /api/order/enquiry | get order detail | JSON | JSON |
 
 
 # product_info_response
+```json
 [
     {
         "id": 1,
@@ -104,4 +105,4 @@ Get | /api/order/enquiry | get order detail | JSON | JSON |
         "promotionEnd": "2022-03-27T14:24:50.631+00:00"
     }
 ]
-
+```

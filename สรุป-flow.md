@@ -1,6 +1,6 @@
 กำหนดให้ user ที่ใช้ใน flow นี้ผ่านการเข้าสู่ระบบมาแล้ว user name: user1
 
-1. ค้นหาชื่อ product ด้วยคีย์เวิร์ด: adidas ระบบจะแสดงข้อมูล 5 product
+1. ค้นหาชื่อ product ด้วยคีย์เวิร์ด: adidas ระบบจะแสดงข้อมูล 5 product [Endpoint: /api/products]
 
 | Id| Name       |
 | - |:-------------:|
@@ -10,12 +10,12 @@
 | 4 | Marjoram adidas NMD Fresh      |
 | 5 | Seaweed adidas NMD Green Sheets      |
 
-2. เลือก product ชิ้นที่ 4 เพื่อดูรายละเอียดสินค้า
-3. เพิ่มสินค้าลงในตะกร้า 1 ชิ้น
-4. ระบบแสดงรายละเอียดสินค้าที่ถูกใส่ลงตะกร้า
-5. กด checkout ระบบจะแสดงที่อยู่จัดส่งของ user ที่อยู่ในระบบมาแสดง (default address)
-6. กด ดำเนินการต่อ ระบบจะแสดงตัวเลือกการชำระเงินของ user ที่อยู่ในระบบมาแสดง (default payment)
-7. กด สั่งซื้อสินค้า ระบบจะสรุปรายละเอียดการชำระเงิน
+2. เลือก product ชิ้นที่ 4 เพื่อดูรายละเอียดสินค้า [Endpoint: /api/products/{id}]
+3. เพิ่มสินค้าลงในตะกร้า 1 ชิ้น [Endpoint: /api/basket/create]
+4. ระบบแสดงรายละเอียดสินค้าที่ถูกใส่ลงตะกร้า [Endpoint: /api/basket/enquiry]
+5. กด checkout ระบบจะแสดงที่อยู่จัดส่งของ user ที่อยู่ในระบบมาแสดง (default address) [Endpoint: /api/shipping/user-address]
+6. กด ดำเนินการต่อ ระบบจะแสดงตัวเลือกการชำระเงินของ user ที่อยู่ในระบบมาแสดง (default payment) [Endpoint: /api/payment/user-payment]
+7. กด สั่งซื้อสินค้า ระบบจะสรุปรายละเอียดการชำระเงิน [Endpoint: /api/order/confirm-order]
 
 ### APIs
 Method| Url | Description | Sample Valid Request Body | Sample Valid Response Body | 

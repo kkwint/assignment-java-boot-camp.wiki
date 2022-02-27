@@ -22,10 +22,10 @@ Method| Url | Description | Sample Valid Request Body | Sample Valid Response Bo
 --- | --- | --- | --- |--- |
 Get | /api/products | get product info | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/product_info_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/product_info_response) | 
 Get | /api/products/{id} | get product detail | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/product_detail_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/product_detail_response) |  
-Seconds | 301 | 283 | 290 | 286 | 
-Seconds | 301 | 283 | 290 | 286 | 
-Seconds | 301 | 283 | 290 | 286 | 
-Seconds | 301 | 283 | 290 | 286 | 
-Seconds | 301 | 283 | 290 | 286 | 
-Seconds | 301 | 283 | 290 | 286 | 
+Post | /api/basket/create | create basket | JSON | JSON | 
+Post | /api/basket/enquiry | get basket detail | JSON | JSON | 
+Get | /api/shipping/user-address | get default user address| JSON | JSON | 
+Get | /api/payment/user-payment | get default user payment | JSON | JSON | 
+Post | /api/order/confirm-order | create order | JSON | JSON | 
+Get | /api/order/enquiry | get order detail | JSON | JSON | 
 

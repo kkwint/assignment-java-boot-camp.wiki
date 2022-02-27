@@ -20,89 +20,12 @@
 ### APIs
 Method| Url | Description | Sample Valid Request Body | Sample Valid Response Body | 
 --- | --- | --- | --- |--- |
-Get | /api/products | get product info | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#product_info_request) | [JSON](#product_info_response) | 
-Get | /api/products/{id} | get product detail | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/product_detail_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/product_detail_response) |  
-Post | /api/basket/create | create basket | JSON | JSON | 
-Post | /api/basket/enquiry | get basket detail | JSON | JSON | 
-Get | /api/shipping/user-address | get default user address| JSON | JSON | 
-Get | /api/payment/user-payment | get default user payment | JSON | JSON | 
-Post | /api/order/confirm-order | create order | JSON | JSON | 
-Get | /api/order/enquiry | get order detail | JSON | JSON | 
+Get | /api/products | get product info | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#product_info_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#product_info_response) | 
+Get | /api/products/{id} | get product detail | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#product_detail_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#product_detail_response) |  
+Post | /api/basket/create | create basket | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#create_basket_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#create_basket_response)| 
+Post | /api/basket/enquiry | get basket detail | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#basket_detail_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#basket_detail_response)| 
+Get | /api/shipping/user-address | get default user address| [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#default_user_address_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#default_user_address_response)| 
+Get | /api/payment/user-payment | get default user payment | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#default_user_payment_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#default_user_payment_response) | 
+Post | /api/order/confirm-order | create order | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#create_order_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#create_order_response)| 
+Get | /api/order/enquiry | get order detail | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#order_detail_request) | [JSON](https://github.com/kkwint/assignment-java-boot-camp/wiki/sample_request#order_detail_response) | 
 
-
-
-# product_info_response
-```json
-[
-    {
-        "id": 1,
-        "name": "adidas NMD V3 Retrieves The OG NMD Colorway",
-        "description": "Curb & Gutter",
-        "price": 100.0,
-        "discount": 0.2,
-        "fullPrice": 125.0,
-        "shop": "Enewetak",
-        "image": "http://dummyimage.com/186x100.png/5fa2dd/ffffff",
-        "createdAt": "2022-02-27T14:24:50.626+00:00",
-        "warranty": "2 Weeks",
-        "promotionStart": "2022-02-27T14:24:50.626+00:00",
-        "promotionEnd": "2022-03-27T14:24:50.626+00:00"
-    },
-    {
-        "id": 2,
-        "name": "adidas NMD_R1 BOBA FETT SPECTOO SHOES",
-        "description": "Site Furnishings",
-        "price": 200.0,
-        "discount": 0.2,
-        "fullPrice": 250.0,
-        "shop": "Al Balyanā",
-        "image": "http://dummyimage.com/245x100.png/dddddd/000000",
-        "createdAt": "2022-02-27T14:24:50.629+00:00",
-        "warranty": "2 Weeks",
-        "promotionStart": "2022-02-27T14:24:50.629+00:00",
-        "promotionEnd": "2022-03-27T14:24:50.629+00:00"
-    },
-    {
-        "id": 3,
-        "name": "Coffee adidas NMD Swiss Choc Almond",
-        "description": "Structural & Misc Steel Erection",
-        "price": 300.0,
-        "discount": 0.2,
-        "fullPrice": 375.0,
-        "shop": "Urachiche",
-        "image": "http://dummyimage.com/130x100.png/5fa2dd/ffffff",
-        "createdAt": "2022-02-27T14:24:50.629+00:00",
-        "warranty": "2 Weeks",
-        "promotionStart": "2022-02-27T14:24:50.629+00:00",
-        "promotionEnd": "2022-03-27T14:24:50.629+00:00"
-    },
-    {
-        "id": 4,
-        "name": "Marjoram adidas NMD Fresh",
-        "description": "HVAC",
-        "price": 400.0,
-        "discount": 0.2,
-        "fullPrice": 500.0,
-        "shop": "Nador",
-        "image": "http://dummyimage.com/230x100.png/5fa2dd/ffffff",
-        "createdAt": "2022-02-27T14:24:50.630+00:00",
-        "warranty": "2 Weeks",
-        "promotionStart": "2022-02-27T14:24:50.630+00:00",
-        "promotionEnd": "2022-03-27T14:24:50.630+00:00"
-    },
-    {
-        "id": 5,
-        "name": "Seaweed adidas NMD Green Sheets",
-        "description": "Curb & Gutter",
-        "price": 500.0,
-        "discount": 0.2,
-        "fullPrice": 625.0,
-        "shop": "Shuishi",
-        "image": "http://dummyimage.com/211x100.png/dddddd/000000",
-        "createdAt": "2022-02-27T14:24:50.631+00:00",
-        "warranty": "2 Weeks",
-        "promotionStart": "2022-02-27T14:24:50.631+00:00",
-        "promotionEnd": "2022-03-27T14:24:50.631+00:00"
-    }
-]
-```
